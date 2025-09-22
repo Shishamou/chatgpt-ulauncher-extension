@@ -9,12 +9,18 @@
     },
     "preferences": [
         {
-            "id": "kw",
+            "id": "kw_normal",
             "type": "keyword",
             "name": "ChatGPT",
             "description": "Keyword to open launch ChatGPT",
             "default_value": "c"
-          }
-          
+        },
+        {
+            "id": "kw_temporary",
+            "type": "keyword",
+            "name": "ChatGPT (Temporary Chat)",
+            "description": "Keyword to open launch ChatGPT in temporary chat",
+            "default_value": "ct"
+        }
     ]
 }
