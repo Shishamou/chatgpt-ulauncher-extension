@@ -1,0 +1,20 @@
+{
+    "required_api_version": "2",
+    "name": "ChatGPT ULaunchar Extension",
+    "description": "Quickly open ChatGPT in your browser.",
+    "developer_name": "Shishamou",
+    "icon": "images/icon.png",
+    "options": {
+        "query_debounce": 0.1
+    },
+    "preferences": [
+        {
+            "id": "kw",
+            "type": "keyword",
+            "name": "ChatGPT",
+            "description": "Keyword to open launch ChatGPT",
+            "default_value": "c"
+          }
+          
+    ]
+}
